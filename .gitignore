@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 检索脚本的本地输出（不入库）
+result.md
+*.search-results.md
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地 ACL 修复备份（若在工作区内生成）
+.acl-recovery/
